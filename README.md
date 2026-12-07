@@ -1,10 +1,9 @@
 ### Hi, I'm Prashanth (PK) 👋
 
-Principal Software Engineer — distributed systems, data platform architecture, and AI infrastructure. 13+ years building high-throughput data and backend systems at scale.
+Lead Software Engineer — data platforms and agentic AI. 15+ years in data engineering and data platforms.
 
-- 🔭 Currently: building backend architecture for AI semantic models and predictive systems
-- ⚡ Past impact: led cloud migration of legacy Hive/warehouse systems to Snowflake + AWS; architected an LTV engine scanning 2B+ users (+10% ARPU, reduced marketing cost); built a real-time fraud detection service (+80% ops productivity, -70% headcount need)
-- 🧰 Stack: Snowflake, AWS, Python, distributed systems, ETL/data warehousing
+- 🔭 Currently: leading the financial engineering organization in bringing AI into the software lifecycle at SeatGeek
+- ⚡ Past impact: led TripAdvisor's migration from a legacy MSBI warehouse to AWS and Snowflake (45% lower infrastructure cost, 3× faster reporting); built lifetime value (LTV) tracking across 2B+ users; built a fraud detection portal that delivered an 80% operational productivity gain
+- 🧰 Stack: Snowflake, AWS, Python, SQL, dbt, Apache Airflow, LLM orchestration, RAG, Terraform, Kubernetes, ETL/ELT design
 - 📜 SnowPro Core Certified
-- 🚧 Currently scoping: a new AI/agentic side project (details TBD — check back soon)
 - 🔗 Site: https://pkracha.github.io
